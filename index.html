@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blog técnico de Gustavo P., estudante de Informática do IFS Campus Tobias Barreto.">
+  <title>Blog do Gustavo | Tecnologia e Informática</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="cabecalho-conteudo">
+      <p class="marca">GUSTAVO P. · INFORMÁTICA</p>
+      <h1>💻 Blog do Dev</h1>
+      <p class="subtitulo">Anotações, experiências e descobertas no mundo da tecnologia.</p>
+      <nav aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#tutoriais">Tutoriais</a>
+        <a href="#sobre">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="layout" id="inicio">
+    <main id="tutoriais">
+      <article class="post">
+        <p class="categoria">HTML · FUNDAMENTOS</p>
+        <h2>O que é HTML semântico?</h2>
+        <p class="info">Publicado em <time datetime="2026-09-01">01/09/2026</time> · 3 min de leitura</p>
+        <p>HTML semântico é utilizar a tag adequada para representar cada parte de uma página. Em vez de organizar todo o conteúdo apenas com <code>div</code>, podemos utilizar elementos como <code>header</code>, <code>nav</code>, <code>main</code>, <code>article</code> e <code>footer</code>.</p>
+        <p>Essa organização facilita a leitura do código, melhora a acessibilidade para pessoas que utilizam leitores de tela e ajuda os mecanismos de busca a compreenderem o conteúdo.</p>
+        <div class="tags"><span>HTML</span><span>Acessibilidade</span><span>Web</span></div>
+      </article>
+
+      <article class="post">
+        <p class="categoria">CSS · LAYOUT</p>
+        <h2>Flexbox ou Grid?</h2>
+        <p class="info">Publicado em <time datetime="2026-09-10">10/09/2026</time> · 4 min de leitura</p>
+        <p>Flexbox e Grid são recursos do CSS usados para organizar elementos. A escolha depende do tipo de layout que queremos construir:</p>
+        <ul>
+          <li><strong>Flexbox:</strong> funciona muito bem para distribuir itens em uma linha ou coluna.</li>
+          <li><strong>Grid:</strong> permite organizar o conteúdo em linhas e colunas ao mesmo tempo.</li>
+        </ul>
+        <blockquote>Uma regra prática: use Flexbox para componentes e menus; use Grid quando precisar estruturar a página em áreas e colunas.</blockquote>
+        <p>Os dois recursos também podem ser utilizados juntos no mesmo projeto.</p>
+        <div class="tags"><span>CSS</span><span>Flexbox</span><span>Grid</span></div>
+      </article>
+
+      <article class="post">
+        <p class="categoria">GITHUB · PUBLICAÇÃO</p>
+        <h2>Publicando meu primeiro site</h2>
+        <p class="info">Publicado em <time datetime="2026-09-20">20/09/2026</time> · 2 min de leitura</p>
+        <p>O GitHub Pages permite publicar sites estáticos gratuitamente. Para colocar um projeto simples no ar, o processo básico é:</p>
+        <ol>
+          <li>Criar um repositório público no GitHub.</li>
+          <li>Enviar os arquivos <code>index.html</code> e <code>style.css</code>.</li>
+          <li>Acessar as configurações do repositório e abrir a opção Pages.</li>
+          <li>Selecionar a branch <code>main</code> e a pasta <code>/(root)</code>.</li>
+        </ol>
+        <p>Depois que a publicação terminar, o GitHub fornece um endereço para acessar o site pelo navegador.</p>
+        <div class="tags"><span>GitHub</span><span>Deploy</span><span>Projetos</span></div>
+      </article>
+    </main>
+
+    <aside class="lateral" id="sobre">
+      <section class="bloco perfil">
+        <div class="avatar" aria-hidden="true">GP</div>
+        <h3>Sobre o autor</h3>
+        <p>Olá! Sou Gustavo P., estudante do 1º ano do curso Técnico em Informática no Instituto Federal de Sergipe — Campus Tobias Barreto.</p>
+        <p>Este espaço reúne conteúdos e aprendizados sobre desenvolvimento web e tecnologia.</p>
+      </section>
+      <section class="bloco">
+        <h3>Categorias</h3>
+        <ul class="categorias">
+          <li><a href="#tutoriais">HTML</a></li>
+          <li><a href="#tutoriais">CSS</a></li>
+          <li><a href="#tutoriais">GitHub</a></li>
+          <li><a href="#tutoriais">Desenvolvimento</a></li>
+        </ul>
+      </section>
+      <section class="bloco destaque">
+        <h3>Objetivo</h3>
+        <p>Aprender, praticar e compartilhar conhecimentos sobre programação e criação de sites.</p>
+      </section>
+    </aside>
+  </div>
+
+  <footer>
+    <p>© 2026 Blog do Dev · Gustavo P. · Construção de Sites 1</p>
+    <p>IFS — Campus Tobias Barreto</p>
+  </footer>
+</body>
+</html>
